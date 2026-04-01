@@ -25,7 +25,11 @@ FinanceApp lets you log, browse, and visualize your personal expenses. It demons
 - 🔌 JSON API endpoint consumed client-side by Chart.js
 
 ---
+<img width="1364" height="596" alt="image" src="https://github.com/user-attachments/assets/cb79e274-866f-4a53-a7b8-245463d7f403" />
 
+<img width="1344" height="600" alt="image" src="https://github.com/user-attachments/assets/25d2a50b-ab42-43e4-8d2d-85caf7057d9c" />
+
+---
 ## 🛠 Tech Stack
 
 | Layer | Technology |
@@ -146,7 +150,7 @@ Navigate to `https://localhost:{port}/Expenses` to get started.
 - [ ] Write **unit tests** for `ExpensesService` using an EF Core in-memory provider
 - [ ] Add a **monthly summary** with running totals
 
-```
+---
 ## What I learned
 
 I've done a bit of .NET before so this project was more about pushing into things I hadn't touched yet. Entity Framework Core was the main one — I knew the basics of databases but doing it Code-First with migrations was new to me and took some getting used to. Dependency injection was something I'd heard about but never really used properly, and building this made me understand why it matters, especially when you're separating your service layer from your controller. The Chart.js part was fun because I connected it to my own /GetChart endpoint and it just worked, which was a good feeling. Not the most complex project but it covered a lot of ground and I feel more confident jumping into bigger .NET projects now.
